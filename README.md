@@ -1,1 +1,0 @@
-Sample size calculator
